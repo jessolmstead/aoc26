@@ -6,6 +6,7 @@ members = ["day*"]
 edition = "2024"
 
 [workspace.dependencies]
+anyhow = "1"
 # Add shared deps here, then use `foo.workspace = true` in a day's Cargo.toml.
 
 # Optimize normal `cargo run` builds while keeping overflow checks and debug info.
