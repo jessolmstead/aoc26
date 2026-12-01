@@ -1,4 +1,13 @@
 [workspace]
 resolver = "3"
-members = ["day01"]
+members = ["day*"]
 
+[workspace.package]
+edition = "2024"
+
+[workspace.dependencies]
+# Add shared deps here, then use `foo.workspace = true` in a day's Cargo.toml.
+
+# Optimize normal `cargo run` builds while keeping overflow checks and debug info.
+[profile.dev]
+opt-level = 3

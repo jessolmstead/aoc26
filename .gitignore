@@ -1,1 +1,15 @@
+# Build output
 /target
+
+# Puzzle inputs (AoC asks that these not be shared); test_input/ is committed
+input/
+
+# AoC session cookie used by ./new-day
+.aoc_session
+
+# RustRover / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
